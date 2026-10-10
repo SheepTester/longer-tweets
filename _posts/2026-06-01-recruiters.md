@@ -210,13 +210,19 @@ the recruiters are from [subgraph](https://subgraph-search.tech/) and used two d
 
 ## micro1
 
+<!-- $50/hr according to email -->
+
 they use hirex consultancy to find gamedev contractors to do AI labelling. they claimed it was $90/hr but after replying with an email containing the word "interested" (hirex has an amazing response time of 2 minutes and apparently collects emails using "google bolean search") the [job listing](https://jobs.micro1.ai/post/43c43368-acf4-42f8-8351-74173291c5ac) says it's only $21/hr
 
 ## [roles.cc](https://www.roles.cc/)
 
+<!-- no comp listed -->
+
 they seek victims for startups and scrape emails from "Contactout and Rocketreach" (they call this activity "enriching")
 
 ## AfterQuery
+
+<!-- $460k OTE whatever that means -->
 
 [amya agency](https://www.amya.agency/) claims afterquery is YC's biggest unicorn. afterquery makes data infra for AI, whatever that means
 
