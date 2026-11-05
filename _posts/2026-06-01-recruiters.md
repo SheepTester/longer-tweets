@@ -227,3 +227,29 @@ they seek victims for startups and scrape emails from "Contactout and Rocketreac
 [amya agency](https://www.amya.agency/) claims afterquery is YC's biggest unicorn. afterquery makes data infra for AI, whatever that means
 
 other victims of amya include: openevidence, profound, listen labs, netic, judgment labs
+
+## Heliux
+
+<!-- $150k -->
+
+they make software for other companies, like defense
+
+## Air Space Intelligence
+
+they want frontend engineers for their mapbox map web app (i guess they have not discovered LLMs yet?) and mentioned my personal web project github repos
+
+they steal emails from [fullenrich](https://fullenrich.com/), which requires you give them your phone number to opt out your email
+
+## Aikendigital Company
+
+<!-- $60k -->
+
+person wrote the initial email in chinese but responded in what looked like authentic human english after i told them in chinese i dont speak chinese, then followed by an AI translation. they scrape emails from github.
+
+the company combines AI and blockchain somehow, and it doesnt seem like they know how either since theyre looking for all kinds of engineers
+
+## ZoomLogi
+
+CEO claims i entered my email into "[wellfound](https://wellfound.tech)" and thus that's how they got it.
+
+the company is shoving AI to healthcare logistics, yet they need a human "founding engineer" for their "small engineering team" to work on a bunch of AI buzzwords.
