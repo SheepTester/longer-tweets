@@ -253,3 +253,25 @@ the company combines AI and blockchain somehow, and it doesnt seem like they kno
 CEO claims i entered my email into "[wellfound](https://wellfound.tech)" and thus that's how they got it.
 
 the company is shoving AI to healthcare logistics, yet they need a human "founding engineer" for their "small engineering team" to work on a bunch of AI buzzwords.
+
+## Benchmark Motion
+
+<!-- $200k -->
+
+they're looking for their first engineer for their group of twenty-some people. after making a golf sim app, the startup wants to pivot to an entire humanoid robot with a factory in socal. you will have to work 5 days in office and then some more on the weekends
+
+the recruiter from autonomous search got my email from gem.com
+
+## The Prompting Company
+
+the company is like SEO for web searches by agents / AI summaries. cofounder summarized my linkedin profile and needs humans to make their workflow setup understandable. but they then realized they don't need a human for this anymore and paused their search
+
+## Ember AI
+
+they're making agents for paying healthcare providers. the cofounder made it sound like they found my resume first, then used contactout to find my email, but my resume has my email so it's more like contactout just gave them a list of emails
+
+## Astrocade
+
+they're making a clone of [playground.google](https://playground.google/) in typescript react native and lots of A/B tests
+
+they're in palo alto and you must go 4 times a week at 10 am. they have free breakfast lunch dinner on those days and will give $200/mo for commuting but will not help you move. they are looking for two people immediately (week of 2026-11-29). the recruiter (from HyperTalent) claims they found my email on "linkedin recruiter" but they did not email the address i put on linkedin
